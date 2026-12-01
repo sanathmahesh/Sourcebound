@@ -4,8 +4,8 @@
  "name": "Walmart Inc.",
  "cik": 104169,
  "sector": "Retail",
- "generated_at": "2026-11-18T07:56:40Z",
- "data_fetched_at": "2026-11-18T01:51:40+00:00",
+ "generated_at": "2026-12-01T00:08:05Z",
+ "data_fetched_at": "2026-12-01T00:08:05+00:00",
  "sources": [
   {
    "form": "10-K",
@@ -16,10 +16,10 @@
   },
   {
    "form": "10-Q",
-   "accession": "0000104169-26-000154",
-   "period_end": "2026-07-31",
-   "filed": "2026-08-28",
-   "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+   "accession": "0000104169-26-000174",
+   "period_end": "2026-10-31",
+   "filed": "2026-11-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
   }
  ],
  "periods": [
@@ -49,13 +49,13 @@
   },
   {
    "label": "LTM",
-   "balance_sheet_date": "2026-07-31",
+   "balance_sheet_date": "2026-10-31",
    "flow_windows": [
     "+ FY0: 2025-02-01 to 2026-01-31",
-    "+ current year-to-date: 2026-02-01 to 2026-07-31",
-    "− prior-year year-to-date: 2025-02-01 to 2025-07-31"
+    "+ current year-to-date: 2026-02-01 to 2026-10-31",
+    "− prior-year year-to-date: 2025-02-01 to 2025-10-31"
    ],
-   "note": "LTM to 2026-07-31 = FY0 + (2026-02-01 to 2026-07-31) - (2025-02-01 to 2025-07-31), from 10-Q 0000104169-26-000154"
+   "note": "LTM to 2026-10-31 = FY0 + (2026-02-01 to 2026-10-31) - (2025-02-01 to 2025-10-31), from 10-Q 0000104169-26-000174"
   }
  ],
  "period_problems": [],
@@ -145,7 +145,7 @@
    "metric_id": "revenue",
    "period": "LTM",
    "label": "Revenue",
-   "value": 735840000000.0,
+   "value": 745179000000.0,
    "unit": "USD",
    "status": "ok",
    "formula": "rank 1: Revenues",
@@ -171,30 +171,30 @@
      "concept": "revenue",
      "tag": "Revenues",
      "fallback_rank": 1,
-     "value": 365688000000.0,
+     "value": 554523000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Revenue",
      "concept": "revenue",
      "tag": "Revenues",
      "fallback_rank": 1,
-     "value": 343011000000.0,
+     "value": 522507000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -283,7 +283,7 @@
    "metric_id": "operating_income",
    "period": "LTM",
    "label": "Operating income",
-   "value": 32280000000.0,
+   "value": 33354000000.0,
    "unit": "USD",
    "status": "ok",
    "formula": "rank 1: OperatingIncomeLoss",
@@ -309,30 +309,30 @@
      "concept": "operating_income",
      "tag": "OperatingIncomeLoss",
      "fallback_rank": 1,
-     "value": 16876000000.0,
+     "value": 24646000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Operating income",
      "concept": "operating_income",
      "tag": "OperatingIncomeLoss",
      "fallback_rank": 1,
-     "value": 14421000000.0,
+     "value": 21117000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -421,7 +421,7 @@
    "metric_id": "d_and_a",
    "period": "LTM",
    "label": "Depreciation and amortisation",
-   "value": 15093000000.0,
+   "value": 15504000000.0,
    "unit": "USD",
    "status": "ok",
    "formula": "rank 3: DepreciationAmortizationAndAccretionNet",
@@ -447,30 +447,30 @@
      "concept": "d_and_a",
      "tag": "DepreciationAmortizationAndAccretionNet",
      "fallback_rank": 3,
-     "value": 7746000000.0,
+     "value": 11763000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Depreciation and amortisation",
      "concept": "d_and_a",
      "tag": "DepreciationAmortizationAndAccretionNet",
      "fallback_rank": 3,
-     "value": 6856000000.0,
+     "value": 10462000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -604,7 +604,7 @@
    "metric_id": "interest_expense",
    "period": "LTM",
    "label": "Interest expense",
-   "value": 2257000000.0,
+   "value": 2347000000.0,
    "unit": "USD",
    "status": "ok",
    "formula": "rank 3: InterestExpenseDebt + FinanceLeaseInterestExpense",
@@ -630,30 +630,30 @@
      "concept": "interest_expense",
      "tag": "InterestExpenseDebt",
      "fallback_rank": 3,
-     "value": 711000000.0,
+     "value": 1359000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Interest expense",
      "concept": "interest_expense",
      "tag": "InterestExpenseDebt",
      "fallback_rank": 3,
-     "value": 1170000000.0,
+     "value": 1733000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Interest expense",
@@ -675,30 +675,30 @@
      "concept": "interest_expense",
      "tag": "FinanceLeaseInterestExpense",
      "fallback_rank": 3,
-     "value": 251000000.0,
+     "value": 377000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Interest expense",
      "concept": "interest_expense",
      "tag": "FinanceLeaseInterestExpense",
      "fallback_rank": 3,
-     "value": 236000000.0,
+     "value": 357000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -807,9 +807,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
@@ -822,9 +822,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -832,7 +832,7 @@
    "metric_id": "short_term_debt",
    "period": "LTM",
    "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
-   "value": 13949000000.0,
+   "value": 15498000000.0,
    "unit": "USD",
    "status": "ok",
    "formula": "rank 2: LongTermDebtCurrent + ShortTermBorrowings + CommercialPaper",
@@ -843,30 +843,30 @@
      "concept": "short_term_debt",
      "tag": "LongTermDebtCurrent",
      "fallback_rank": 2,
-     "value": 3470000000.0,
+     "value": 3221000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
      "concept": "short_term_debt",
      "tag": "ShortTermBorrowings",
      "fallback_rank": 2,
-     "value": 10479000000.0,
+     "value": 12277000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -1065,9 +1065,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
@@ -1080,9 +1080,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
@@ -1095,9 +1095,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Finance-lease liabilities (current plus non-current)",
@@ -1110,9 +1110,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Finance-lease liabilities (current plus non-current)",
@@ -1125,9 +1125,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -1135,7 +1135,7 @@
    "metric_id": "total_debt",
    "period": "LTM",
    "label": "Total debt (borrowings plus finance-lease liabilities)",
-   "value": 57243000000.0,
+   "value": 64292000000.0,
    "unit": "USD",
    "status": "ok",
    "formula": "rank 1: LongTermDebtNoncurrent + [short_term_debt] + [finance_lease_liabilities]",
@@ -1146,75 +1146,75 @@
      "concept": "total_debt",
      "tag": "LongTermDebtNoncurrent",
      "fallback_rank": 1,
-     "value": 36462000000.0,
+     "value": 41962000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
      "concept": "short_term_debt",
      "tag": "LongTermDebtCurrent",
      "fallback_rank": 2,
-     "value": 3470000000.0,
+     "value": 3221000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
      "concept": "short_term_debt",
      "tag": "ShortTermBorrowings",
      "fallback_rank": 2,
-     "value": 10479000000.0,
+     "value": 12277000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Finance-lease liabilities (current plus non-current)",
      "concept": "finance_lease_liabilities",
      "tag": "FinanceLeaseLiabilityCurrent",
      "fallback_rank": 1,
-     "value": 880000000.0,
+     "value": 893000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Finance-lease liabilities (current plus non-current)",
      "concept": "finance_lease_liabilities",
      "tag": "FinanceLeaseLiabilityNoncurrent",
      "fallback_rank": 1,
-     "value": 5952000000.0,
+     "value": 5939000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -1293,9 +1293,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -1303,7 +1303,7 @@
    "metric_id": "cash",
    "period": "LTM",
    "label": "Cash and cash equivalents",
-   "value": 11529000000.0,
+   "value": 13432000000.0,
    "unit": "USD",
    "status": "ok",
    "formula": "rank 1: CashAndCashEquivalentsAtCarryingValue",
@@ -1314,15 +1314,15 @@
      "concept": "cash",
      "tag": "CashAndCashEquivalentsAtCarryingValue",
      "fallback_rank": 1,
-     "value": 11529000000.0,
+     "value": 13432000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -1463,7 +1463,7 @@
    "metric_id": "cfo",
    "period": "LTM",
    "label": "Cash from operations",
-   "value": 42923000000.0,
+   "value": 43549000000.0,
    "unit": "USD",
    "status": "ok",
    "formula": "rank 1: NetCashProvidedByUsedInOperatingActivities",
@@ -1489,30 +1489,30 @@
      "concept": "cfo",
      "tag": "NetCashProvidedByUsedInOperatingActivities",
      "fallback_rank": 1,
-     "value": 19710000000.0,
+     "value": 29436000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Cash from operations",
      "concept": "cfo",
      "tag": "NetCashProvidedByUsedInOperatingActivities",
      "fallback_rank": 1,
-     "value": 18352000000.0,
+     "value": 27452000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -1601,7 +1601,7 @@
    "metric_id": "capex",
    "period": "LTM",
    "label": "Capital expenditure",
-   "value": 29414000000.0,
+   "value": 30636000000.0,
    "unit": "USD",
    "status": "ok",
    "formula": "rank 1: PaymentsToAcquirePropertyPlantAndEquipment",
@@ -1627,30 +1627,30 @@
      "concept": "capex",
      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
      "fallback_rank": 1,
-     "value": 14181000000.0,
+     "value": 22621000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Capital expenditure",
      "concept": "capex",
      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
      "fallback_rank": 1,
-     "value": 11409000000.0,
+     "value": 18627000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -1739,7 +1739,7 @@
    "metric_id": "dividends",
    "period": "LTM",
    "label": "Dividends paid",
-   "value": 7697000000.0,
+   "value": 7790000000.0,
    "unit": "USD",
    "status": "ok",
    "formula": "rank 2: PaymentsOfDividendsCommonStock",
@@ -1765,30 +1765,30 @@
      "concept": "dividends",
      "tag": "PaymentsOfDividendsCommonStock",
      "fallback_rank": 2,
-     "value": 3945000000.0,
+     "value": 5913000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Dividends paid",
      "concept": "dividends",
      "tag": "PaymentsOfDividendsCommonStock",
      "fallback_rank": 2,
-     "value": 3755000000.0,
+     "value": 5630000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -2027,9 +2027,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -2054,9 +2054,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Finance-lease liabilities (current plus non-current)",
@@ -2069,9 +2069,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -2205,7 +2205,7 @@
    "metric_id": "ebitda",
    "period": "LTM",
    "label": "EBITDA",
-   "value": 47373000000.0,
+   "value": 48858000000.0,
    "unit": "USD",
    "status": "ok",
    "formula": "operating_income + d_and_a",
@@ -2231,30 +2231,30 @@
      "concept": "operating_income",
      "tag": "OperatingIncomeLoss",
      "fallback_rank": 1,
-     "value": 16876000000.0,
+     "value": 24646000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Operating income",
      "concept": "operating_income",
      "tag": "OperatingIncomeLoss",
      "fallback_rank": 1,
-     "value": 14421000000.0,
+     "value": 21117000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Depreciation and amortisation",
@@ -2276,30 +2276,30 @@
      "concept": "d_and_a",
      "tag": "DepreciationAmortizationAndAccretionNet",
      "fallback_rank": 3,
-     "value": 7746000000.0,
+     "value": 11763000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Depreciation and amortisation",
      "concept": "d_and_a",
      "tag": "DepreciationAmortizationAndAccretionNet",
      "fallback_rank": 3,
-     "value": 6856000000.0,
+     "value": 10462000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -2558,9 +2558,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
@@ -2573,9 +2573,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
@@ -2588,9 +2588,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Finance-lease liabilities (current plus non-current)",
@@ -2603,9 +2603,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Finance-lease liabilities (current plus non-current)",
@@ -2618,9 +2618,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Operating income",
@@ -2658,7 +2658,7 @@
    "metric_id": "debt_to_ebitda",
    "period": "LTM",
    "label": "Debt / EBITDA",
-   "value": 1.208346526502438,
+   "value": 1.3158950427770273,
    "unit": "x",
    "status": "ok",
    "formula": "total_debt / EBITDA",
@@ -2669,75 +2669,75 @@
      "concept": "total_debt",
      "tag": "LongTermDebtNoncurrent",
      "fallback_rank": 1,
-     "value": 36462000000.0,
+     "value": 41962000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
      "concept": "short_term_debt",
      "tag": "LongTermDebtCurrent",
      "fallback_rank": 2,
-     "value": 3470000000.0,
+     "value": 3221000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
      "concept": "short_term_debt",
      "tag": "ShortTermBorrowings",
      "fallback_rank": 2,
-     "value": 10479000000.0,
+     "value": 12277000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Finance-lease liabilities (current plus non-current)",
      "concept": "finance_lease_liabilities",
      "tag": "FinanceLeaseLiabilityCurrent",
      "fallback_rank": 1,
-     "value": 880000000.0,
+     "value": 893000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Finance-lease liabilities (current plus non-current)",
      "concept": "finance_lease_liabilities",
      "tag": "FinanceLeaseLiabilityNoncurrent",
      "fallback_rank": 1,
-     "value": 5952000000.0,
+     "value": 5939000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Operating income",
@@ -2759,30 +2759,30 @@
      "concept": "operating_income",
      "tag": "OperatingIncomeLoss",
      "fallback_rank": 1,
-     "value": 16876000000.0,
+     "value": 24646000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Operating income",
      "concept": "operating_income",
      "tag": "OperatingIncomeLoss",
      "fallback_rank": 1,
-     "value": 14421000000.0,
+     "value": 21117000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Depreciation and amortisation",
@@ -2804,30 +2804,30 @@
      "concept": "d_and_a",
      "tag": "DepreciationAmortizationAndAccretionNet",
      "fallback_rank": 3,
-     "value": 7746000000.0,
+     "value": 11763000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Depreciation and amortisation",
      "concept": "d_and_a",
      "tag": "DepreciationAmortizationAndAccretionNet",
      "fallback_rank": 3,
-     "value": 6856000000.0,
+     "value": 10462000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -3122,9 +3122,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
@@ -3137,9 +3137,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
@@ -3152,9 +3152,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Finance-lease liabilities (current plus non-current)",
@@ -3167,9 +3167,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Finance-lease liabilities (current plus non-current)",
@@ -3182,9 +3182,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Cash and cash equivalents",
@@ -3197,9 +3197,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Operating income",
@@ -3237,7 +3237,7 @@
    "metric_id": "net_leverage",
    "period": "LTM",
    "label": "Net leverage",
-   "value": 0.9649800519283136,
+   "value": 1.0409758893118835,
    "unit": "x",
    "status": "ok",
    "formula": "(total_debt - cash - short_term_investments) / EBITDA",
@@ -3250,90 +3250,90 @@
      "concept": "total_debt",
      "tag": "LongTermDebtNoncurrent",
      "fallback_rank": 1,
-     "value": 36462000000.0,
+     "value": 41962000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
      "concept": "short_term_debt",
      "tag": "LongTermDebtCurrent",
      "fallback_rank": 2,
-     "value": 3470000000.0,
+     "value": 3221000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
      "concept": "short_term_debt",
      "tag": "ShortTermBorrowings",
      "fallback_rank": 2,
-     "value": 10479000000.0,
+     "value": 12277000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Finance-lease liabilities (current plus non-current)",
      "concept": "finance_lease_liabilities",
      "tag": "FinanceLeaseLiabilityCurrent",
      "fallback_rank": 1,
-     "value": 880000000.0,
+     "value": 893000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Finance-lease liabilities (current plus non-current)",
      "concept": "finance_lease_liabilities",
      "tag": "FinanceLeaseLiabilityNoncurrent",
      "fallback_rank": 1,
-     "value": 5952000000.0,
+     "value": 5939000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Cash and cash equivalents",
      "concept": "cash",
      "tag": "CashAndCashEquivalentsAtCarryingValue",
      "fallback_rank": 1,
-     "value": 11529000000.0,
+     "value": 13432000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Operating income",
@@ -3355,30 +3355,30 @@
      "concept": "operating_income",
      "tag": "OperatingIncomeLoss",
      "fallback_rank": 1,
-     "value": 16876000000.0,
+     "value": 24646000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Operating income",
      "concept": "operating_income",
      "tag": "OperatingIncomeLoss",
      "fallback_rank": 1,
-     "value": 14421000000.0,
+     "value": 21117000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Depreciation and amortisation",
@@ -3400,30 +3400,30 @@
      "concept": "d_and_a",
      "tag": "DepreciationAmortizationAndAccretionNet",
      "fallback_rank": 3,
-     "value": 7746000000.0,
+     "value": 11763000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Depreciation and amortisation",
      "concept": "d_and_a",
      "tag": "DepreciationAmortizationAndAccretionNet",
      "fallback_rank": 3,
-     "value": 6856000000.0,
+     "value": 10462000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -3647,7 +3647,7 @@
    "metric_id": "interest_coverage",
    "period": "LTM",
    "label": "EBITDA / interest",
-   "value": 20.989366415595924,
+   "value": 20.81721346399659,
    "unit": "x",
    "status": "ok",
    "formula": "EBITDA / interest_expense",
@@ -3673,30 +3673,30 @@
      "concept": "operating_income",
      "tag": "OperatingIncomeLoss",
      "fallback_rank": 1,
-     "value": 16876000000.0,
+     "value": 24646000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Operating income",
      "concept": "operating_income",
      "tag": "OperatingIncomeLoss",
      "fallback_rank": 1,
-     "value": 14421000000.0,
+     "value": 21117000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Depreciation and amortisation",
@@ -3718,30 +3718,30 @@
      "concept": "d_and_a",
      "tag": "DepreciationAmortizationAndAccretionNet",
      "fallback_rank": 3,
-     "value": 7746000000.0,
+     "value": 11763000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Depreciation and amortisation",
      "concept": "d_and_a",
      "tag": "DepreciationAmortizationAndAccretionNet",
      "fallback_rank": 3,
-     "value": 6856000000.0,
+     "value": 10462000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Interest expense",
@@ -3763,30 +3763,30 @@
      "concept": "interest_expense",
      "tag": "InterestExpenseDebt",
      "fallback_rank": 3,
-     "value": 711000000.0,
+     "value": 1359000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Interest expense",
      "concept": "interest_expense",
      "tag": "InterestExpenseDebt",
      "fallback_rank": 3,
-     "value": 1170000000.0,
+     "value": 1733000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Interest expense",
@@ -3808,30 +3808,30 @@
      "concept": "interest_expense",
      "tag": "FinanceLeaseInterestExpense",
      "fallback_rank": 3,
-     "value": 251000000.0,
+     "value": 377000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Interest expense",
      "concept": "interest_expense",
      "tag": "FinanceLeaseInterestExpense",
      "fallback_rank": 3,
-     "value": 236000000.0,
+     "value": 357000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -4120,9 +4120,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
@@ -4135,9 +4135,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
@@ -4150,9 +4150,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Finance-lease liabilities (current plus non-current)",
@@ -4165,9 +4165,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Finance-lease liabilities (current plus non-current)",
@@ -4180,9 +4180,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -4190,7 +4190,7 @@
    "metric_id": "fcf_to_debt",
    "period": "LTM",
    "label": "FCF / debt",
-   "value": 23.59939206540538,
+   "value": 20.084925029552668,
    "unit": "%",
    "status": "ok",
    "formula": "(cfo - capex) / total_debt",
@@ -4216,30 +4216,30 @@
      "concept": "cfo",
      "tag": "NetCashProvidedByUsedInOperatingActivities",
      "fallback_rank": 1,
-     "value": 19710000000.0,
+     "value": 29436000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Cash from operations",
      "concept": "cfo",
      "tag": "NetCashProvidedByUsedInOperatingActivities",
      "fallback_rank": 1,
-     "value": 18352000000.0,
+     "value": 27452000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Capital expenditure",
@@ -4261,105 +4261,105 @@
      "concept": "capex",
      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
      "fallback_rank": 1,
-     "value": 14181000000.0,
+     "value": 22621000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Capital expenditure",
      "concept": "capex",
      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
      "fallback_rank": 1,
-     "value": 11409000000.0,
+     "value": 18627000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Total debt (borrowings plus finance-lease liabilities)",
      "concept": "total_debt",
      "tag": "LongTermDebtNoncurrent",
      "fallback_rank": 1,
-     "value": 36462000000.0,
+     "value": 41962000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
      "concept": "short_term_debt",
      "tag": "LongTermDebtCurrent",
      "fallback_rank": 2,
-     "value": 3470000000.0,
+     "value": 3221000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
      "concept": "short_term_debt",
      "tag": "ShortTermBorrowings",
      "fallback_rank": 2,
-     "value": 10479000000.0,
+     "value": 12277000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Finance-lease liabilities (current plus non-current)",
      "concept": "finance_lease_liabilities",
      "tag": "FinanceLeaseLiabilityCurrent",
      "fallback_rank": 1,
-     "value": 880000000.0,
+     "value": 893000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Finance-lease liabilities (current plus non-current)",
      "concept": "finance_lease_liabilities",
      "tag": "FinanceLeaseLiabilityNoncurrent",
      "fallback_rank": 1,
-     "value": 5952000000.0,
+     "value": 5939000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -4597,9 +4597,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Cash from operations",
@@ -4627,9 +4627,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
@@ -4642,9 +4642,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Capital expenditure",
@@ -4682,7 +4682,7 @@
    "metric_id": "liquidity_coverage",
    "period": "LTM",
    "label": "Liquidity coverage",
-   "value": 1.0664316490403447,
+   "value": 1.056690898301313,
    "unit": "x",
    "status": "ok",
    "formula": "(cash + short_term_investments + undrawn_revolver + max(cfo, 0)) / (short_term_debt + capex + dividends)",
@@ -4696,15 +4696,15 @@
      "concept": "cash",
      "tag": "CashAndCashEquivalentsAtCarryingValue",
      "fallback_rank": 1,
-     "value": 11529000000.0,
+     "value": 13432000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Cash from operations",
@@ -4726,60 +4726,60 @@
      "concept": "cfo",
      "tag": "NetCashProvidedByUsedInOperatingActivities",
      "fallback_rank": 1,
-     "value": 19710000000.0,
+     "value": 29436000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Cash from operations",
      "concept": "cfo",
      "tag": "NetCashProvidedByUsedInOperatingActivities",
      "fallback_rank": 1,
-     "value": 18352000000.0,
+     "value": 27452000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
      "concept": "short_term_debt",
      "tag": "LongTermDebtCurrent",
      "fallback_rank": 2,
-     "value": 3470000000.0,
+     "value": 3221000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
      "concept": "short_term_debt",
      "tag": "ShortTermBorrowings",
      "fallback_rank": 2,
-     "value": 10479000000.0,
+     "value": 12277000000.0,
      "unit": "USD",
-     "period": "at 2026-07-31",
+     "period": "at 2026-10-31",
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Capital expenditure",
@@ -4801,30 +4801,30 @@
      "concept": "capex",
      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
      "fallback_rank": 1,
-     "value": 14181000000.0,
+     "value": 22621000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Capital expenditure",
      "concept": "capex",
      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
      "fallback_rank": 1,
-     "value": 11409000000.0,
+     "value": 18627000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Dividends paid",
@@ -4846,30 +4846,30 @@
      "concept": "dividends",
      "tag": "PaymentsOfDividendsCommonStock",
      "fallback_rank": 2,
-     "value": 3945000000.0,
+     "value": 5913000000.0,
      "unit": "USD",
-     "period": "2026-02-01 to 2026-07-31",
+     "period": "2026-02-01 to 2026-10-31",
      "role": "current year-to-date",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Dividends paid",
      "concept": "dividends",
      "tag": "PaymentsOfDividendsCommonStock",
      "fallback_rank": 2,
-     "value": 3755000000.0,
+     "value": 5630000000.0,
      "unit": "USD",
-     "period": "2025-02-01 to 2025-07-31",
+     "period": "2025-02-01 to 2025-10-31",
      "role": "prior-year year-to-date",
      "sign": -1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -4894,9 +4894,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
@@ -4909,9 +4909,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Debt maturing in year two",
@@ -4951,9 +4951,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
@@ -4966,9 +4966,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Debt maturing in year two",
@@ -4996,9 +4996,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
@@ -5011,9 +5011,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
@@ -5026,9 +5026,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Finance-lease liabilities (current plus non-current)",
@@ -5041,9 +5041,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Finance-lease liabilities (current plus non-current)",
@@ -5056,9 +5056,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   },
@@ -5086,9 +5086,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Short-term debt (short-term borrowings plus current portion of long-term debt)",
@@ -5101,9 +5101,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     },
     {
      "label": "Debt maturing in year two",
@@ -5131,9 +5131,9 @@
      "role": "balance sheet",
      "sign": 1,
      "form": "10-Q",
-     "accession": "0000104169-26-000154",
-     "filed": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm"
+     "accession": "0000104169-26-000174",
+     "filed": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
     }
    ]
   }
@@ -5147,7 +5147,7 @@
     "FY-2": 1.2065097131094815,
     "FY-1": 1.0819687625528698,
     "FY0": 1.1702325792677386,
-    "LTM": 1.208346526502438
+    "LTM": 1.3158950427770273
    },
    "statuses": {
     "FY-2": "ok",
@@ -5165,7 +5165,7 @@
     "FY-2": 0.9526309018397016,
     "FY-1": 0.8684341107251718,
     "FY0": 0.9265921686199691,
-    "LTM": 0.9649800519283136
+    "LTM": 1.0409758893118835
    },
    "statuses": {
     "FY-2": "ok",
@@ -5183,7 +5183,7 @@
     "FY-2": 15.034816247582205,
     "FY-1": 16.091634980988594,
     "FY0": 16.300629396519806,
-    "LTM": 20.989366415595924
+    "LTM": 20.81721346399659
    },
    "statuses": {
     "FY-2": "ok",
@@ -5201,7 +5201,7 @@
     "FY-2": 32.24499370881406,
     "FY-1": 27.647958069447476,
     "FY0": 28.96376375599247,
-    "LTM": 23.59939206540538
+    "LTM": 20.084925029552668
    },
    "statuses": {
     "FY-2": "ok",
@@ -5219,7 +5219,7 @@
     "FY-2": 1.4673811592803578,
     "FY-1": 1.2585438746990618,
     "FY0": 1.1807528168537043,
-    "LTM": 1.0664316490403447
+    "LTM": 1.056690898301313
    },
    "statuses": {
     "FY-2": "ok",
@@ -5291,7 +5291,7 @@
     "id": "debt_to_ebitda",
     "label": "Debt / EBITDA",
     "period": "LTM",
-    "value": 1.208346526502438,
+    "value": 1.3158950427770273,
     "status": "ok",
     "band": 2,
     "weight": 0.2,
@@ -5302,7 +5302,7 @@
     "id": "net_leverage",
     "label": "Net debt / EBITDA",
     "period": "LTM",
-    "value": 0.9649800519283136,
+    "value": 1.0409758893118835,
     "status": "ok",
     "band": 2,
     "weight": 0.1,
@@ -5313,7 +5313,7 @@
     "id": "interest_coverage",
     "label": "EBITDA / interest",
     "period": "LTM",
-    "value": 20.989366415595924,
+    "value": 20.81721346399659,
     "status": "ok",
     "band": 1,
     "weight": 0.25,
@@ -5324,7 +5324,7 @@
     "id": "fcf_to_debt",
     "label": "FCF / debt",
     "period": "LTM",
-    "value": 23.59939206540538,
+    "value": 20.084925029552668,
     "status": "ok",
     "band": 3,
     "weight": 0.2,
@@ -5335,7 +5335,7 @@
     "id": "liquidity_coverage",
     "label": "Liquidity sources / uses",
     "period": "LTM",
-    "value": 1.0664316490403447,
+    "value": 1.056690898301313,
     "status": "ok",
     "band": 5,
     "weight": 0.15,
@@ -5512,7 +5512,7 @@
    "id": "reconciliation:total_debt:LTM:34",
    "category": "reconciliation",
    "severity": "warning",
-   "message": "total debt uses rank 1 LongTermDebtNoncurrent + [short_term_debt] + [finance_lease_liabilities] = $57,243m, but rank 6 DebtLongtermAndShorttermCombinedAmount = $39,932m (-30.2%). Check which matches the balance sheet.",
+   "message": "total debt uses rank 1 LongTermDebtNoncurrent + [short_term_debt] + [finance_lease_liabilities] = $64,292m, but rank 6 DebtLongtermAndShorttermCombinedAmount = $45,183m (-29.7%). Check which matches the balance sheet.",
    "ref": "total_debt"
   }
  ],
@@ -5705,7 +5705,7 @@
    "kind": "fallback",
    "concept": "short_term_debt",
    "period": "LTM",
-   "message": "used rank 2 LongTermDebtCurrent + ShortTermBorrowings + CommercialPaper because rank 1 DebtCurrent: DebtCurrent not reported at 2026-07-31",
+   "message": "used rank 2 LongTermDebtCurrent + ShortTermBorrowings + CommercialPaper because rank 1 DebtCurrent: DebtCurrent not reported at 2026-10-31",
    "severity": "info",
    "subject": "LongTermDebtCurrent + ShortTermBorrowings + CommercialPaper"
   },
@@ -5721,7 +5721,7 @@
    "kind": "assumed_zero",
    "concept": "short_term_investments",
    "period": "LTM",
-   "message": "assumed zero: not reported (rank 1 ShortTermInvestments: ShortTermInvestments not reported at 2026-07-31; rank 2 MarketableSecuritiesCurrent: MarketableSecuritiesCurrent not reported at 2026-07-31; rank 3 AvailableForSaleSecuritiesDebtSecuritiesCurrent: AvailableForSaleSecuritiesDebtSecuritiesCurrent not reported at 2026-07-31)",
+   "message": "assumed zero: not reported (rank 1 ShortTermInvestments: ShortTermInvestments not reported at 2026-10-31; rank 2 MarketableSecuritiesCurrent: MarketableSecuritiesCurrent not reported at 2026-10-31; rank 3 AvailableForSaleSecuritiesDebtSecuritiesCurrent: AvailableForSaleSecuritiesDebtSecuritiesCurrent not reported at 2026-10-31)",
    "severity": "info",
    "subject": "short_term_investments"
   },
@@ -5737,7 +5737,7 @@
    "kind": "assumed_zero",
    "concept": "undrawn_revolver",
    "period": "LTM",
-   "message": "assumed zero: not reported (rank 1 LineOfCreditFacilityRemainingBorrowingCapacity: LineOfCreditFacilityRemainingBorrowingCapacity not reported at 2026-07-31)",
+   "message": "assumed zero: not reported (rank 1 LineOfCreditFacilityRemainingBorrowingCapacity: LineOfCreditFacilityRemainingBorrowingCapacity not reported at 2026-10-31)",
    "severity": "info",
    "subject": "undrawn_revolver"
   },
@@ -5793,7 +5793,7 @@
    "kind": "reconciliation",
    "concept": "total_debt",
    "period": "LTM",
-   "message": "total debt uses rank 1 LongTermDebtNoncurrent + [short_term_debt] + [finance_lease_liabilities] = $57,243m, but rank 6 DebtLongtermAndShorttermCombinedAmount = $39,932m (-30.2%). Check which matches the balance sheet.",
+   "message": "total debt uses rank 1 LongTermDebtNoncurrent + [short_term_debt] + [finance_lease_liabilities] = $64,292m, but rank 6 DebtLongtermAndShorttermCombinedAmount = $45,183m (-29.7%). Check which matches the balance sheet.",
    "severity": "warning",
    "subject": "total_debt"
   }

@@ -1,6 +1,6 @@
 {
  "schema_version": "1",
- "generated_at": "2026-11-18T07:56:41Z",
+ "generated_at": "2026-12-01T00:08:05Z",
  "companies": [
   {
    "ticker": "WMT",
@@ -15,56 +15,56 @@
      "metric_id": "debt_to_ebitda",
      "label": "Debt / EBITDA",
      "period": "LTM",
-     "value": 1.208346526502438,
+     "value": 1.3158950427770273,
      "unit": "x",
      "status": "ok",
-     "display": "1.21x"
+     "display": "1.32x"
     },
     {
      "metric_id": "net_leverage",
      "label": "Net leverage",
      "period": "LTM",
-     "value": 0.9649800519283136,
+     "value": 1.0409758893118835,
      "unit": "x",
      "status": "ok",
-     "display": "0.96x"
+     "display": "1.04x"
     },
     {
      "metric_id": "interest_coverage",
      "label": "EBITDA / interest",
      "period": "LTM",
-     "value": 20.989366415595924,
+     "value": 20.81721346399659,
      "unit": "x",
      "status": "ok",
-     "display": "20.99x"
+     "display": "20.82x"
     },
     {
      "metric_id": "fcf_to_debt",
      "label": "FCF / debt",
      "period": "LTM",
-     "value": 23.59939206540538,
+     "value": 20.084925029552668,
      "unit": "%",
      "status": "ok",
-     "display": "23.6%"
+     "display": "20.1%"
     },
     {
      "metric_id": "liquidity_coverage",
      "label": "Liquidity coverage",
      "period": "LTM",
-     "value": 1.0664316490403447,
+     "value": 1.056690898301313,
      "unit": "x",
      "status": "ok",
-     "display": "1.07x"
+     "display": "1.06x"
     }
    ],
    "latest_filing": {
     "form": "10-Q",
-    "accession": "0000104169-26-000154",
-    "period_end": "2026-07-31",
-    "filed": "2026-08-28"
+    "accession": "0000104169-26-000174",
+    "period_end": "2026-10-31",
+    "filed": "2026-11-30"
    },
-   "data_to": "2026-07-31",
-   "memo_status": "current",
+   "data_to": "2026-10-31",
+   "memo_status": "stale",
    "memo_date": "2026-11-18",
    "memo_model": "zai-org/GLM-5.3",
    "verification": {
