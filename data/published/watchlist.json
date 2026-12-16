@@ -1,6 +1,6 @@
 {
  "schema_version": "1",
- "checked_at": "2026-12-12T04:17:43Z",
+ "checked_at": "2026-12-16T05:04:20Z",
  "items": [
   {
    "ticker": "WMT",
@@ -465,30 +465,30 @@
    "name": "ORACLE CORP",
    "latest_filing": {
     "form": "10-Q",
-    "accession": "0001193125-26-389274",
-    "period_end": "2026-08-31",
-    "filed": "2026-09-11"
+    "accession": "0001193125-26-497485",
+    "period_end": "2026-11-30",
+    "filed": "2026-12-15"
    },
-   "data_to": "2026-08-31",
-   "memo_status": "current",
+   "data_to": "2026-11-30",
+   "memo_status": "stale",
    "memo_date": "2026-11-18",
    "changes": [
     {
      "metric_id": "debt_to_ebitda",
      "label": "Debt / EBITDA",
      "fy0": 4.590033444816053,
-     "ltm": 3.963757440037716,
-     "change": -0.6262760047783376,
-     "display": "-0.63x",
+     "ltm": 3.7393183279742765,
+     "change": -0.8507151168417768,
+     "display": "-0.85x",
      "flagged": false
     },
     {
      "metric_id": "interest_coverage",
      "label": "EBITDA / interest",
      "fy0": 6.501413350728419,
-     "ltm": 6.649294670846395,
-     "change": 0.1478813201179756,
-     "display": "+0.15x",
+     "ltm": 6.969343850842596,
+     "change": 0.4679305001141767,
+     "display": "+0.47x",
      "flagged": false
     }
    ],
@@ -499,7 +499,7 @@
      "rule": "liquidity coverage below 1.2 (warning) or 1.0 (alert)",
      "metric_id": "liquidity_coverage",
      "from": "1.20x threshold",
-     "to": "0.94x"
+     "to": "0.78x"
     }
    ]
   },
